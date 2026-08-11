@@ -1,0 +1,547 @@
+:root {
+    --bg: #050507;
+    --panel: rgba(14, 8, 18, 0.94);
+    --pink: #ff2bb5;
+    --purple: #9d4edd;
+    --cyan: #46f7d7;
+    --green: #00e59b;
+    --red: #ff4d6d;
+    --amber: #ffd166;
+    --text: #ffffff;
+    --border: rgba(255, 43, 181, 0.58);
+}
+
+/* =========================
+   APP / STREAMLIT SHELL
+   ========================= */
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(119, 0, 93, 0.12), transparent 28%),
+        radial-gradient(circle at 80% 0%, rgba(80, 30, 150, 0.10), transparent 25%),
+        var(--bg) !important;
+    color: #ffffff !important;
+}
+
+[data-testid="stHeader"],
+header[data-testid="stHeader"],
+.stApp > header {
+    display: none !important;
+}
+
+.block-container {
+    padding-top: 1rem !important;
+    padding-bottom: 2rem;
+    max-width: 1600px;
+}
+
+/* =========================
+   GLOBAL TEXT
+   ========================= */
+
+.stApp p,
+.stApp label,
+.stApp small,
+.stApp li,
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5,
+.stApp h6,
+[data-testid="stMarkdownContainer"],
+[data-testid="stCaptionContainer"],
+[data-testid="stWidgetLabel"],
+[data-testid="stMetricLabel"] {
+    color: #ffffff !important;
+}
+
+h1, h2, h3 {
+    letter-spacing: 0.02em;
+}
+
+.small-muted,
+.kpi-label,
+.kpi-sub,
+.section-title,
+.metric-name,
+.disclaimer {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Semantic colours */
+.positive { color: var(--green) !important; }
+.negative { color: var(--red) !important; }
+.pink { color: var(--pink) !important; }
+.cyan-text { color: var(--cyan) !important; }
+.amber { color: var(--amber) !important; }
+
+/* =========================
+   SIDEBAR
+   ========================= */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #09070d 0%, #050507 100%) !important;
+    border-right: 1px solid rgba(255, 43, 181, 0.25);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] h4,
+[data-testid="stSidebar"] h5,
+[data-testid="stSidebar"] h6,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] small,
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.18) !important;
+}
+
+/* .SA inline code */
+[data-testid="stSidebar"] code,
+.stApp code {
+    color: #ffffff !important;
+    background: #24242c !important;
+    border: 1px solid rgba(255,255,255,0.30) !important;
+    border-radius: 4px !important;
+    padding: 1px 5px !important;
+}
+
+/* =========================
+   SIDEBAR COLLAPSE BUTTON
+   ========================= */
+
+/* Keep button visible */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapseButton"] button {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Force collapse icon white */
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapseButton"] svg *,
+[data-testid="stSidebarCollapseButton"] path {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Compatibility fallback */
+[data-testid="stSidebar"] button[kind="header"],
+[data-testid="stSidebar"] button[kind="header"] svg,
+[data-testid="stSidebar"] button[kind="header"] svg *,
+[data-testid="stSidebar"] button[kind="header"] path {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* =========================
+   TICKER
+   ========================= */
+
+[data-testid="stSidebar"] [data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stSidebar"] [data-testid="stTextInput"] input {
+    background: #0b0a0f !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stTextInput"] input {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    caret-color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stTextInput"] input::placeholder {
+    color: #8f8f9b !important;
+    -webkit-text-fill-color: #8f8f9b !important;
+    opacity: 1 !important;
+}
+
+/* =========================
+   HISTORY SELECTBOX
+   ========================= */
+
+/* Whole select is white */
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    background: #ffffff !important;
+    color: #111111 !important;
+    position: relative !important;
+}
+
+/* Selected value is black */
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] > div > div,
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] span,
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] input {
+    color: #111111 !important;
+    -webkit-text-fill-color: #111111 !important;
+    opacity: 1 !important;
+}
+
+/* Hide Streamlit's original chevron only */
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] svg {
+    visibility: hidden !important;
+}
+
+/* Draw our own reliable black arrow */
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] > div::after {
+    content: "▼" !important;
+    position: absolute !important;
+    right: 13px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    color: #111111 !important;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: none !important;
+    z-index: 9999 !important;
+}
+
+/* Opened dropdown */
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+[data-baseweb="menu"] ul {
+    background: #ffffff !important;
+}
+
+[data-baseweb="popover"] *,
+[data-baseweb="menu"] *,
+[data-baseweb="menu"] li,
+[role="option"] {
+    color: #111111 !important;
+    -webkit-text-fill-color: #111111 !important;
+}
+
+[role="option"]:hover {
+    background: #eeeeee !important;
+}
+
+/* =========================
+   PORTFOLIO VALUE
+   ========================= */
+
+[data-testid="stSidebar"] [data-testid="stNumberInput"] [data-baseweb="input"],
+[data-testid="stSidebar"] [data-testid="stNumberInput"] input {
+    background: #ffffff !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stNumberInput"] input {
+    color: #111111 !important;
+    -webkit-text-fill-color: #111111 !important;
+    caret-color: #111111 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stNumberInput"] button,
+[data-testid="stSidebar"] [data-testid="stNumberInput"] button *,
+[data-testid="stSidebar"] [data-testid="stNumberInput"] svg,
+[data-testid="stSidebar"] [data-testid="stNumberInput"] svg path {
+    color: #111111 !important;
+    fill: #111111 !important;
+}
+
+/* Slider */
+[data-testid="stSidebar"] [data-testid="stSlider"] div {
+    color: #ffffff;
+}
+
+/* =========================
+   CARDS
+   ========================= */
+
+.neon-card {
+    background: linear-gradient(180deg, rgba(17, 8, 21, 0.96), rgba(8, 8, 13, 0.97));
+    border: 1px solid rgba(255, 43, 181, 0.68);
+    border-radius: 14px;
+    padding: 16px 18px;
+    min-height: 116px;
+    box-shadow:
+        0 0 18px rgba(255, 43, 181, 0.18),
+        inset 0 0 28px rgba(255, 43, 181, 0.045);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neon-card:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 0 28px rgba(255, 43, 181, 0.30),
+        inset 0 0 32px rgba(255, 43, 181, 0.06);
+}
+
+.neon-card.green {
+    border-color: rgba(0,229,155,0.42);
+}
+
+.neon-card.cyan {
+    border-color: rgba(70,247,215,0.40);
+}
+
+.neon-card.red {
+    border-color: rgba(255,77,109,0.44);
+}
+
+.kpi-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.kpi-value {
+    font-size: 1.78rem;
+    font-weight: 750;
+    line-height: 1.05;
+    color: #ffffff;
+}
+
+.kpi-sub {
+    margin-top: 8px;
+    font-size: 0.80rem;
+}
+
+.section-title {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    margin: 2px 0 10px 2px;
+}
+
+/* =========================
+   HERO
+   ========================= */
+
+.hero-shell {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255,43,181,0.58);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    background:
+        linear-gradient(110deg, rgba(255,43,181,0.10), rgba(70,247,215,0.035) 50%, rgba(157,78,221,0.10)),
+        rgba(7,7,10,0.94);
+    box-shadow: 0 0 26px rgba(255,43,181,0.13);
+}
+
+.hero-shell::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -35%;
+    width: 25%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.10), transparent);
+    transform: skewX(-20deg);
+    animation: heroSweep 5.5s infinite;
+}
+
+@keyframes heroSweep {
+    0% { left: -35%; }
+    55% { left: 120%; }
+    100% { left: 120%; }
+}
+
+.hero-title {
+    font-size: 1.65rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+}
+
+.hero-sub {
+    margin-top: 5px;
+    color: #ffffff !important;
+    font-size: 0.88rem;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #00f5a0;
+    margin-right: 8px;
+    box-shadow: 0 0 12px #00f5a0;
+    animation: pulseDot 1.5s infinite;
+}
+
+@keyframes pulseDot {
+    0%,100% { opacity: 1; transform: scale(1); }
+    50% { opacity: .45; transform: scale(.72); }
+}
+
+/* =========================
+   SIGNAL BOX / BOT
+   ========================= */
+
+.signal-box {
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,43,181,0.42);
+    background: linear-gradient(145deg, rgba(39,8,32,0.72), rgba(10,9,15,0.96));
+    box-shadow: inset 0 0 24px rgba(255,43,181,0.05);
+}
+
+.signal-main {
+    font-size: 2.2rem;
+    line-height: 1;
+    font-weight: 850;
+    letter-spacing: 0.04em;
+}
+
+.signal-bot {
+    border: 1px solid rgba(70,247,215,0.58);
+    border-radius: 15px;
+    padding: 16px 18px;
+    background:
+        radial-gradient(circle at 0% 0%, rgba(70,247,215,.10), transparent 38%),
+        rgba(6,10,12,.96);
+    box-shadow: 0 0 22px rgba(70,247,215,.11);
+}
+
+.bot-name {
+    font-size: 0.72rem;
+    letter-spacing: .18em;
+    font-weight: 800;
+    color: #46f7d7 !important;
+}
+
+.bot-signal {
+    font-size: 2rem;
+    font-weight: 950;
+    letter-spacing: .09em;
+    margin-top: 7px;
+}
+
+.bot-stream {
+    margin-top: 11px;
+    font-family: monospace;
+    font-size: .78rem;
+    line-height: 1.7;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.bot-chip {
+    display: inline-block;
+    padding: 3px 8px;
+    margin-right: 5px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.16);
+}
+
+.bot-buy { color: #00f5a0 !important; border-color: rgba(0,245,160,.4); }
+.bot-sell { color: #ff4d6d !important; border-color: rgba(255,77,109,.4); }
+.bot-hold { color: #ffd166 !important; border-color: rgba(255,209,102,.4); }
+
+/* =========================
+   METRICS / WARNING / TABLE
+   ========================= */
+
+.metric-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    font-size: 0.86rem;
+}
+
+.metric-row:last-child {
+    border-bottom: none;
+}
+
+.metric-value {
+    color: #ffffff;
+    font-weight: 650;
+}
+
+.risk-warning {
+    margin: 14px 0 18px 0;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,209,102,.50);
+    background: rgba(255,209,102,.055);
+    font-size: .78rem;
+    line-height: 1.45;
+    color: #ffffff !important;
+}
+
+.risk-warning b {
+    color: #ffd166 !important;
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid rgba(255,43,181,0.18);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 16px rgba(255,43,181,0.07);
+}
+
+.stButton > button {
+    background: linear-gradient(90deg, rgba(255,43,181,0.16), rgba(157,78,221,0.15));
+    border: 1px solid rgba(255,43,181,0.45);
+    color: #ffffff;
+    border-radius: 9px;
+}
+
+/* =========================
+   PLOTLY READABILITY
+   ========================= */
+
+.js-plotly-plot .plotly text,
+.js-plotly-plot .main-svg text,
+.js-plotly-plot .legend text,
+.js-plotly-plot .xtick text,
+.js-plotly-plot .ytick text,
+.js-plotly-plot .annotation-text,
+.js-plotly-plot .gtitle,
+.js-plotly-plot .colorbar text {
+    fill: #ffffff !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+.js-plotly-plot .gridlayer path {
+    stroke: rgba(255,255,255,0.10) !important;
+}
+
+/* FORCE SIDEBAR COLLAPSE ICON TO PURE WHITE */
+
+[data-testid="stSidebarCollapseButton"] * {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebar"] button[data-testid="stBaseButton-headerNoPadding"] * {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    stroke: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Streamlit Material icon used for the << symbol */
+[data-testid="stSidebar"] .material-symbols-rounded,
+[data-testid="stSidebar"] .material-symbols-outlined,
+[data-testid="stSidebar"] span[class*="material"] {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    opacity: 1 !important;
+}
